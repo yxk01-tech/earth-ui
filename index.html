@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bebe Bear</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="page-progress" aria-label="Page progress">
+      <a href="#hero" class="progress-dot is-active" data-target="hero">
+        <span class="sr-only">首屏</span>
+      </a>
+      <a href="#intro" class="progress-dot" data-target="intro">
+        <span class="sr-only">背景介绍</span>
+      </a>
+      <a href="#views" class="progress-dot" data-target="views">
+        <span class="sr-only">三视图展示</span>
+      </a>
+    </div>
+
+    <main class="page">
+      <section id="hero" class="hero-section section" data-section="hero">
+        <div class="hero-stage">
+          <p class="hero-wordmark reveal">BEBE BEAR</p>
+          <div class="hero-image-layer" aria-hidden="true">
+            <img src="./assets/images/hero.png" alt="" class="hero-image hero-image-backdrop" />
+            <img src="./assets/images/hero.png" alt="" class="hero-image hero-image-foreground" />
+          </div>
+        </div>
+
+        <div class="hero-footer">
+          <p class="hero-credit reveal">intellectual property design · 2023</p>
+          <div class="hero-meta reveal">
+            <p class="hero-meta-cn">童语星球·贝贝熊</p>
+            <p class="hero-meta-en">LingoPlanet· BEBE BEAR</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="intro" class="intro-section section section-light" data-section="intro">
+        <header class="section-title reveal">
+          <h2>背景介绍</h2>
+          <p>–BACKGROUND INTRODUCTION–</p>
+          <span class="title-line" aria-hidden="true"></span>
+        </header>
+
+        <div class="intro-copy">
+          <p class="intro-copy-cn reveal">
+            在宇宙深处，有一颗专属于孩子们的语言星球——“童语星球”。这里的居民不会用文字交流，他们用故事、歌谣和图像表达情感与思想。为了帮助地球上的孩子们更好地掌握语言，童语星球派出了一位友善的黄色小熊大使，来到地球，成为孩子们的语言启蒙伙伴。他就是我们的主角——贝贝熊 Bebe Bear。
+          </p>
+          <p class="intro-copy-en reveal">
+            In the depths of the universe lies a language planet made just for children—“Tongyu
+            Planet.” The residents of this magical world don’t communicate through written words;
+            instead, they express their emotions and thoughts through stories, songs, and images.
+            To help children on Earth better grasp language, Tongyu Planet has sent a friendly
+            yellow bear ambassador to our world. He is here to become a companion in every
+            child’s language journey. This is our hero—Bebe Bear.
+          </p>
+        </div>
+
+        <div class="keyword-block">
+          <header class="section-title reveal keyword-title">
+            <h3>关键词推导</h3>
+            <p>–KEY WORD–</p>
+            <span class="title-line" aria-hidden="true"></span>
+          </header>
+
+          <div class="keyword-grid">
+            <article class="keyword-card reveal keyword-card-warm">
+              <span>温暖</span>
+            </article>
+            <article class="keyword-card reveal keyword-card-story">
+              <span>故事性</span>
+            </article>
+            <article class="keyword-card reveal keyword-card-innocent">
+              <span>童真</span>
+            </article>
+            <article class="keyword-card reveal keyword-card-energy">
+              <span>活力</span>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="views" class="views-section section" data-section="views">
+        <header class="views-header reveal">
+          <div class="views-tab tab-left">平面</div>
+          <div class="views-heading">
+            <h2>三视图展示</h2>
+            <p>THREE VIEWS</p>
+          </div>
+          <div class="views-tab tab-right">三维</div>
+        </header>
+
+        <div class="views-panels">
+          <section class="view-panel reveal">
+            <div class="view-card-row">
+              <button class="view-card" type="button" data-open-modal="flat-back">
+                <img src="./assets/images/bear-flat-back.png" alt="贝贝熊平面背视图" />
+                <span class="view-label">BACK</span>
+              </button>
+              <button class="view-card" type="button" data-open-modal="flat-front">
+                <img src="./assets/images/bear-flat-front.png" alt="贝贝熊平面正视图" />
+                <span class="view-label">FRONT</span>
+              </button>
+              <button class="view-card" type="button" data-open-modal="flat-side">
+                <img src="./assets/images/bear-flat-side.png" alt="贝贝熊平面侧视图" />
+                <span class="view-label">SIDE</span>
+              </button>
+            </div>
+          </section>
+
+          <section class="view-panel reveal">
+            <div class="view-card-row">
+              <button class="view-card view-card-3d" type="button" data-open-modal="render-back">
+                <img src="./assets/images/bear-back.png" alt="贝贝熊三维背视图" />
+                <span class="view-label">BACK</span>
+              </button>
+              <button class="view-card view-card-3d" type="button" data-open-modal="render-front">
+                <img src="./assets/images/bear-front.png" alt="贝贝熊三维正视图" />
+                <span class="view-label">FRONT</span>
+              </button>
+              <button class="view-card view-card-3d" type="button" data-open-modal="render-side">
+                <img src="./assets/images/bear-side.png" alt="贝贝熊三维侧视图" />
+                <span class="view-label">SIDE</span>
+              </button>
+            </div>
+          </section>
+        </div>
+
+        <footer class="views-footer reveal">
+          <p>BRAND &amp; IP ECOLOGICAL INCUBATION CHAIN</p>
+          <p>© 2023 IP DESIGN</p>
+          <p>Bebe bear design</p>
+        </footer>
+      </section>
+    </main>
+
+    <div class="modal" id="character-modal" aria-hidden="true">
+      <div class="modal-backdrop" data-close-modal></div>
+      <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <button class="modal-close" type="button" aria-label="关闭" data-close-modal>
+          <span></span>
+          <span></span>
+        </button>
+        <div class="modal-media">
+          <img id="modal-image" src="" alt="" />
+        </div>
+        <div class="modal-copy">
+          <p class="modal-kicker" id="modal-kicker"></p>
+          <h3 id="modal-title"></h3>
+          <p id="modal-description"></p>
+        </div>
+      </div>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
